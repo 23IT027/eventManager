@@ -705,6 +705,13 @@ class _QuickActionButton extends StatelessWidget {
           color: color.withOpacity(0.12),
           borderRadius: BorderRadius.circular(AppDimensions.radiusMedium),
           border: Border.all(color: color.withOpacity(0.3)),
+          boxShadow: [
+            BoxShadow(
+              color: color.withOpacity(0.1),
+              blurRadius: 12,
+              offset: const Offset(0, 3),
+            ),
+          ],
         ),
         child: Column(
           children: [
@@ -717,6 +724,7 @@ class _QuickActionButton extends StatelessWidget {
                 fontSize: 11,
                 fontWeight: FontWeight.bold,
               ),
+              textAlign: TextAlign.center,
             ),
           ],
         ),

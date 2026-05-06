@@ -278,7 +278,8 @@ class _EventSetupScreenState extends State<EventSetupScreen>
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(AppDimensions.radiusMedium),
                   ),
-                  elevation: 0,
+                  elevation: AppDimensions.elevationButton,
+                  shadowColor: AppColors.primary.withOpacity(0.3),
                 ),
                 child: _isCreating
                     ? const SizedBox(

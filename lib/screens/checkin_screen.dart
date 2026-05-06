@@ -505,7 +505,8 @@ class _CheckInScreenState extends State<CheckInScreen>
                       borderRadius: BorderRadius.circular(AppDimensions.radiusMedium),
                     ),
                     padding: const EdgeInsets.symmetric(horizontal: 20),
-                    elevation: 0,
+                    elevation: AppDimensions.elevationButton,
+                    shadowColor: AppColors.primary.withOpacity(0.3),
                   ),
                   child: _isProcessing
                       ? const SizedBox(

@@ -104,4 +104,22 @@ class AppDimensions {
 
   static const double elevationCard = 2.0;
   static const double elevationModal = 8.0;
+  static const double elevationButton = 4.0;
+
+  // Shadow definitions
+  static const List<BoxShadow> cardShadow = [
+    BoxShadow(
+      color: Color(0x1A000000),
+      blurRadius: 12.0,
+      offset: Offset(0, 2),
+    ),
+  ];
+
+  static const List<BoxShadow> buttonShadow = [
+    BoxShadow(
+      color: Color(0x0D000000),
+      blurRadius: 8.0,
+      offset: Offset(0, 2),
+    ),
+  ];
 }
